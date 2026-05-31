@@ -1,0 +1,6 @@
+System Architecture Design Configuration,5-Fold Mean CV Accuracy (%),Empirical Test Accuracy (%),Weighted F1-Score Metric,Area Under Curve (ROC-AUC)
+Logistic Regression,88.73,87.8,0.906,0.949
+Support Vector Machine,90.42,89.48,0.92,0.954
+LSTM + CRF Pipeline,N/A (Deep Network),91.63,0.812,0.864
+BERTweet-Urdu,N/A (Transformer),93.73,0.842,0.895
+Graph Attention Network (GAT),N/A (Graph Network),94.68,0.869,0.925

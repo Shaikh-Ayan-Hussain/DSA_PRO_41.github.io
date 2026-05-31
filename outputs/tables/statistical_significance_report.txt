@@ -1,0 +1,2 @@
+Target System Champion Model: Proposed Text-GAT Engine
+Calculated 95% Bound Coordinates: [93.67% to 95.73%]

@@ -1,0 +1,5 @@
+Pipeline Node Architecture Configuration,Acquired Accuracy Results (%)
+Full Proposed System Framework (Daraz_Urdu_Balanced -> Cleaned Script),94.68
+Sub-Variant A Check: Bypassing Token Stopwords Extraction Nodes,92.23
+Sub-Variant B Check: Bypassing Numeric Punctuation Noise Strip Rules,92.88000000000001
+Raw Baseline Structure: Processing Direct Unconverted Native Input File,72.4
